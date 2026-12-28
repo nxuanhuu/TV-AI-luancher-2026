@@ -1,0 +1,6 @@
+# Mỗi dòng một package. Xem kết quả "scan" trước khi "apply".
+com.google.android.feedback
+com.android.printspooler
+com.google.android.play.games
+com.google.android.videos
+com.google.android.music
